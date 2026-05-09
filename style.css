@@ -40,52 +40,59 @@ button  { cursor: pointer; font-family: inherit; }
    ============================================================ */
 
 :root {
-  /* ── Brand Colours ── */
-  --color-primary:       #2563EB;   /* Main blue — buttons, links, accents  */
-  --color-primary-dark:  #1D4ED8;   /* Darker blue — hover states           */
-  --color-primary-light: rgba(37, 99, 235, 0.10); /* Subtle blue tint       */
-  --color-secondary:     #7C3AED;   /* Purple — gradients, badges           */
-  --color-success:       #059669;   /* Green — completed, habits done       */
-  --color-danger:        #DC2626;   /* Red — delete, overdue                */
-  --color-warning:       #D97706;   /* Amber — medium priority, streaks     */
+  /* PRIMARY BRAND */
+  --color-primary: #059c02;
+  --color-primary-dark: #047857;
+  --color-primary-light: rgba(5, 156, 2, 0.1);
 
-  /* ── Page Backgrounds ── */
-  --bg-page:    #F1F5F9;   /* Light grey page background                    */
-  --bg-surface: #FFFFFF;   /* White — cards, header, sections               */
-  --bg-sidebar: #1E293B;   /* Dark navy — sidebar                           */
+  /* SECONDARY / ACCENT */
+  --color-secondary: #14b8a6;
 
-  /* ── Text Colours ── */
-  --text-primary:   #0F172A;   /* Near-black — headings, important text     */
-  --text-secondary: #475569;   /* Mid grey — body text, descriptions        */
-  --text-muted:     #94A3B8;   /* Light grey — placeholders, labels         */
+  /* STATUS COLORS */
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
 
-  /* ── Borders ── */
-  --border-color: #E2E8F0;   /* Subtle grey border for cards and inputs     */
+  /* OPTIONAL SUPPORT COLORS */
+  --color-info: #06b6d4;
+  --color-accent: #84cc16;
 
-  /* ── Border Radius (rounded corners) ── */
-  --radius-sm:   6px;      /* Buttons, inputs, small elements               */
-  --radius-md:   10px;     /* Cards, forms                                  */
-  --radius-lg:   16px;     /* Section containers                            */
-  --radius-full: 9999px;   /* Fully round — badges, pills                   */
+  /* Background colours */
+  --bg-page: #F5F7FA;
+  --bg-surface: #FFFFFF;
+  --bg-sidebar: #111827;
 
-  /* ── Shadows ── */
-  --shadow-sm: 0 1px 3px  rgba(0, 0, 0, 0.08);   /* Subtle card shadow    */
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);   /* Hover, elevated cards */
-  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);   /* Modals, dropdowns     */
+  /* Text colours */
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+  --text-on-dark: #F3F4F6;
 
-  /* ── Spacing Scale ── */
-  --space-xs:  4px;
-  --space-sm:  8px;
-  --space-md:  16px;
-  --space-lg:  24px;
-  --space-xl:  32px;
+  /* Border */
+  --border-color: #E5E7EB;
+  --border-radius-sm: 6px;
+  --border-radius-md: 10px;
+  --border-radius-lg: 16px;
+  --border-radius-full: 100px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Spacing scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
   --space-2xl: 48px;
 
-  /* ── Typography ── */
-  --font-heading: 'Syne',    'Segoe UI', sans-serif;
-  --font-body:    'DM Sans', 'Segoe UI', sans-serif;
+  /* Typography */
+  --font-heading: "Syne", "Segoe UI", sans-serif;
+  --font-body: "DM Sans", "Segoe UI", sans-serif;
 
-  /* ── Layout ── */
+  /* Layout */
   --sidebar-width: 240px;
   --header-height: 64px;
 }
