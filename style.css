@@ -1,0 +1,170 @@
+/* ============================================================
+   FOCUSFLOW — STARTER STYLESHEET
+   The Proxy Academy · Cohort 1
+
+   INSTRUCTOR NOTE:
+   This file is provided to students at the start of Lesson 4.
+   The :root block (design tokens) is pre-written so students
+   never have to understand CSS variables to USE them.
+   Teach variables in 2 minutes ("think of these like a paint
+   set — the colours are already mixed, just use them"), then
+   move on. Students will understand them properly in Cohort 2.
+
+   Everything below :root is EMPTY — students write it
+   lesson by lesson.
+   ============================================================ */
+
+
+/* ============================================================
+   RESET — Applied first, before anything else
+   Students copy this once in Lesson 3. Never touch it again.
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul, ol  { list-style: none; }
+a       { text-decoration: none; color: inherit; }
+img     { max-width: 100%; display: block; }
+button  { cursor: pointer; font-family: inherit; }
+
+
+/* ============================================================
+   DESIGN TOKENS — Pre-written. Students use, never edit.
+   Lesson 4: explain in 2 minutes, move on.
+   ============================================================ */
+
+:root {
+  /* ── Brand Colours ── */
+  --color-primary:       #2563EB;   /* Main blue — buttons, links, accents  */
+  --color-primary-dark:  #1D4ED8;   /* Darker blue — hover states           */
+  --color-primary-light: rgba(37, 99, 235, 0.10); /* Subtle blue tint       */
+  --color-secondary:     #7C3AED;   /* Purple — gradients, badges           */
+  --color-success:       #059669;   /* Green — completed, habits done       */
+  --color-danger:        #DC2626;   /* Red — delete, overdue                */
+  --color-warning:       #D97706;   /* Amber — medium priority, streaks     */
+
+  /* ── Page Backgrounds ── */
+  --bg-page:    #F1F5F9;   /* Light grey page background                    */
+  --bg-surface: #FFFFFF;   /* White — cards, header, sections               */
+  --bg-sidebar: #1E293B;   /* Dark navy — sidebar                           */
+
+  /* ── Text Colours ── */
+  --text-primary:   #0F172A;   /* Near-black — headings, important text     */
+  --text-secondary: #475569;   /* Mid grey — body text, descriptions        */
+  --text-muted:     #94A3B8;   /* Light grey — placeholders, labels         */
+
+  /* ── Borders ── */
+  --border-color: #E2E8F0;   /* Subtle grey border for cards and inputs     */
+
+  /* ── Border Radius (rounded corners) ── */
+  --radius-sm:   6px;      /* Buttons, inputs, small elements               */
+  --radius-md:   10px;     /* Cards, forms                                  */
+  --radius-lg:   16px;     /* Section containers                            */
+  --radius-full: 9999px;   /* Fully round — badges, pills                   */
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 3px  rgba(0, 0, 0, 0.08);   /* Subtle card shadow    */
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);   /* Hover, elevated cards */
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);   /* Modals, dropdowns     */
+
+  /* ── Spacing Scale ── */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+  --space-2xl: 48px;
+
+  /* ── Typography ── */
+  --font-heading: 'Syne',    'Segoe UI', sans-serif;
+  --font-body:    'DM Sans', 'Segoe UI', sans-serif;
+
+  /* ── Layout ── */
+  --sidebar-width: 240px;
+  --header-height: 64px;
+}
+
+
+/* ============================================================
+   DARK MODE — Also pre-written.
+   Students add the toggle button JS in Lesson 9.
+   CSS variables make this automatic — no individual
+   element changes needed.
+   ============================================================ */
+
+[data-theme="dark"] {
+  --bg-page:         #0B0D12;
+  --bg-surface:      #13161F;
+  --bg-sidebar:      #0D0F17;
+  --text-primary:    #E8EAF0;
+  --text-secondary:  #A0A8C0;
+  --text-muted:      #5A6080;
+  --border-color:    #1E2235;
+  --shadow-sm: 0 1px 3px  rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.40);
+}
+
+[data-theme="dark"] .welcome-banner {
+  background: linear-gradient(135deg, #1E3A8A 0%, #4C1D95 100%);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .task-form {
+  background: var(--bg-page);
+}
+
+
+/* ============================================================
+   ANIMATIONS — Pre-written. Used from Lesson 9.
+   ============================================================ */
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0  0   rgba(5, 150, 105, 0.4); }
+  70%  { box-shadow: 0 0 0  16px rgba(5, 150, 105, 0);  }
+  100% { box-shadow: 0 0 0  0   rgba(5, 150, 105, 0);   }
+}
+
+/* Accessibility — users who prefer no motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration:       0.01ms !important;
+    animation-iteration-count: 1    !important;
+    transition-duration:      0.01ms !important;
+  }
+}
+
+
+/* ============================================================
+   STUDENTS WRITE EVERYTHING BELOW THIS LINE
+   Lesson by lesson, feature by feature.
+   ============================================================ */
+
+/* Lesson 3  → Base styles: html, body, headings, paragraphs  */
+/* Lesson 3  → Header styles                                   */
+/* Lesson 3  → Sidebar styles                                  */
+/* Lesson 4  → Typography refinements (after Google Fonts)     */
+/* Lesson 5  → Section cards (.task-section, .habit-section…)  */
+/* Lesson 5  → Box model spacing throughout                    */
+/* Lesson 6  → Form styles (.form-group, label, input, select) */
+/* Lesson 7  → Button system (.btn, .btn-primary, etc.)        */
+/* Lesson 7  → Habit section styles                            */
+/* Lesson 8  → Timer circle and stats grid                     */
+/* Lesson 9  → Animations applied to elements                  */
+/* Lesson 10 → Media queries (responsive)                      */
